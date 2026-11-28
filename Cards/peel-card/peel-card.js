@@ -1,7 +1,7 @@
 const COMPONENT={
  'peel-card':{name:'Peel Card',hint:'Hover to peel the corner',desc:'The bottom corner folds up in 3D to reveal a second colour underneath.',cat:'Cards',
   inner:'<!-- your content -->',
-  /* kinex.js: paste this css into the kinex.js stylesheet (no JS needed) */
+  
   css:`/* kinex.js: paste this css */
 .kx-peel{--kx-w:300px;--kx-bg:#141821;--kx-under:#f97316;--kx-fg:#fff;--kx-radius:18px;--kx-peel:70px;--kx-fold:62deg;position:relative;display:inline-block;vertical-align:top;box-sizing:border-box;width:var(--kx-w);aspect-ratio:5/7;padding:1.6rem;border-radius:var(--kx-radius);background:var(--kx-bg);color:var(--kx-fg);font-family:inherit;overflow:hidden;isolation:isolate;perspective:700px;box-shadow:0 18px 40px #0006;transition:transform .45s cubic-bezier(.2,.9,.3,1),box-shadow .45s;outline:none}
 .kx-peel:hover,.kx-peel:focus-visible{transform:translateY(-7px);box-shadow:0 30px 62px #0007}
