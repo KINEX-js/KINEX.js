@@ -15,6 +15,4 @@ const COMPONENT={
    {g:'Card',f:[{l:'Background',v:'--kx-bg',t:'color',d:'#141821'},{l:'Text',v:'--kx-fg',t:'color',d:'#ffffff'},{l:'Underneath',v:'--kx-under',t:'color',d:'#f97316'}]},
    {g:'Fold',f:[{l:'Corner size',v:'--kx-peel',t:'range',min:40,max:120,d:70,u:'px'},{l:'Fold angle',v:'--kx-fold',t:'range',min:20,max:88,d:62,u:'deg'}]},
    {g:'Size',f:[{l:'Width',v:'--kx-w',t:'range',min:200,max:400,d:300,u:'px'},{l:'Corners',v:'--kx-radius',t:'range',min:0,max:40,d:18,u:'px'}]}]},
-
- /* ══════════════════════════ NEW BUTTONS ══════════════════════════ */
 }
