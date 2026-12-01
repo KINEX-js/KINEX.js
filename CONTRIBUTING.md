@@ -82,11 +82,11 @@ git checkout -b feature/component-name
 
 Suggested branch prefixes:
 
-- `feature/` — New features or components.
-- `fix/` — Bug fixes.
-- `docs/` — Documentation improvements.
-- `refactor/` — Code restructuring.
-- `test/` — Testing improvements.
+- `feature/` ~ New features or components.
+- `fix/` ~ Bug fixes.
+- `docs/` ~ Documentation improvements.
+- `refactor/` ~ Code restructuring.
+- `test/` ~ Testing improvements.
 
 ### 4. Make Your Changes
 
