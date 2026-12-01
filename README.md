@@ -185,10 +185,10 @@ We're just getting started, and every contribution counts: a new component, a bu
 
 <div align="center">
 
-### Built for the web. Built by the community.
+### Designed by [Ali Ahmad Khan](https://github.com/AliAhmad1101) · Developed by [Ali Ahmad Khan](https://github.com/AliAhmad1101) | [Ankita Tudu](https://github.com/AnkitaTudu) | And Team.  
 
 Released under the [MIT License](LICENSE).
 
-<sub>© KINEX Team · Open source</sub>
+<sub>© KINEX Team · Open source · Built for the web. Built by the community.</sub>
 
 </div>
