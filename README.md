@@ -185,7 +185,7 @@ We're just getting started, and every contribution counts: a new component, a bu
 
 <div align="center">
 
-### Designed by [Ali Ahmad Khan](https://github.com/AliAhmad1101) · Developed by [Ali Ahmad Khan](https://github.com/AliAhmad1101) | [Ankita Tudu](https://github.com/AnkitaTudu) | And Team.  
+#### Designed by [Ali Ahmad Khan](https://github.com/AliAhmad1101) · Developed by [Ali Ahmad Khan](https://github.com/AliAhmad1101) | [Ankita Tudu](https://github.com/AnkitaTudu) | And Team.  
 
 Released under the [MIT License](LICENSE).
 
