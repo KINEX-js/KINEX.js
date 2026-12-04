@@ -13,7 +13,14 @@
 [![Stars](https://img.shields.io/github/stars/KINEX-js/KINEX.js?style=for-the-badge&logo=github&color=30D158&labelColor=08090B)](https://github.com/KINEX-js/KINEX.js/stargazers)
 [![License](https://img.shields.io/github/license/KINEX-js/KINEX.js?style=for-the-badge&color=30D158&labelColor=08090B)](LICENSE)
 [![Dependencies](https://img.shields.io/badge/DEPENDENCIES-ZERO-30D158?style=for-the-badge&labelColor=08090B)](#-why-kinex)
+[![Components](https://img.shields.io/badge/COMPONENTS-31-30D158?style=for-the-badge&labelColor=08090B)](#-showcase)
 
+<br>
+
+<br>
+ 
+**KINEX.js** is an open-source frontend library of lightweight, CDN-based JavaScript components. Add one script tag and your pages come alive.
+ 
 <br>
 
 **[⚡ Quick start](#-quick-start)** &nbsp;·&nbsp; **[🎨 Showcase](#-showcase)** &nbsp;·&nbsp; **[🧩 How it works](#-how-it-works)** &nbsp;·&nbsp; **[🤝 Contribute](#-contributing)**
